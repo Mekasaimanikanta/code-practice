@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codeyard — Coding playground</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><span class="logo" aria-hidden="true">&gt;_</span> Codeyard</a>
+  <span class="top-note">Personal workspace</span>
+</header>
+<main>
+  <section class="intro">
+    <h1>Coding playground<span>.</span></h1>
+    <p>Pick a language, try an idea, and see it run.</p>
+  </section>
+  <div class="layout">
+    <aside>
+      <section class="panel sidebar">
+        <h2>Languages</h2>
+        <div class="languages" aria-label="Languages">
+          <button data-lang="python" aria-pressed="true"><span class="badge py">Py</span>Python<span class="chev">›</span></button>
+          <button data-lang="java" aria-pressed="false"><span class="badge ja">Ja</span>Java<span class="chev">›</span></button>
+          <button data-lang="html" aria-pressed="false"><span class="badge ht">&lt;&gt;</span>HTML<span class="chev">›</span></button>
+          <button data-lang="css" aria-pressed="false"><span class="badge cs">#</span>CSS<span class="chev">›</span></button>
+        </div>
+      </section>
+      <section class="panel sidebar practice">
+        <h2>Practice</h2>
+        <label for="exercise">Exercise</label>
+        <select id="exercise"></select>
+        <h3 id="challenge-title"></h3>
+        <p id="challenge-text"></p>
+        <button id="restore" class="secondary">Load starter code</button>
+      </section>
+    </aside>
+    <section class="workspace" aria-label="Code workspace">
+      <section class="panel editor-panel">
+        <div class="bar">
+          <span class="filename"><span class="file-icon" aria-hidden="true">▤</span><strong id="filename">main.py</strong></span>
+          <button id="run"><span aria-hidden="true">▶</span> <span id="run-label">Run code</span></button>
+        </div>
+        <div class="editor">
+          <div class="gutter" aria-hidden="true"><div id="lines"></div></div>
+          <div class="typing">
+            <pre id="highlight" aria-hidden="true"></pre>
+            <textarea id="code" aria-label="Source code" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off"></textarea>
+          </div>
+        </div>
+        <div class="editor-footer"><span id="position">Ln 1, Col 1</span><span><kbd>Ctrl</kbd> + <kbd>Enter</kbd> to run</span></div>
+      </section>
+      <section class="panel output-panel">
+        <div class="bar output-bar">
+          <h2><span class="output-icon" aria-hidden="true">&gt;_</span> <span id="output-title">Output</span></h2>
+          <button id="clear" class="secondary">Clear</button>
+        </div>
+        <div id="output-content">
+          <pre id="output" role="status"></pre>
+          <iframe id="preview" title="Web preview" sandbox hidden></iframe>
+        </div>
+        <details id="stdin-panel">
+          <summary>Program input</summary>
+          <textarea id="stdin" aria-label="Program input" placeholder="Optional. Enter one line per input call."></textarea>
+        </details>
+      </section>
+    </section>
+  </div>
+</main>
+</body>
+</html>
